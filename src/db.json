@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "hari",
+      "course": "java",
+      "fee": 50000
+    },
+    {
+      "id": 2,
+      "username": "ananya",
+      "course": "python",
+      "fee": 45000
+    },
+    {
+      "id": 3,
+      "username": "uday",
+      "course": "data science",
+      "fee": 32000
+    },
+    {
+      "id": 4,
+      "username": "basha",
+      "course": "aws",
+      "fee": 30000
+    },
+    {
+      "id": "1234",
+      "name": "Varshini",
+      "place": "hyderabad",
+      "phone": "9704698107"
+    },
+    {
+      "id": "4321",
+      "name": "sai",
+      "place": "bejjanki",
+      "phone": "7995397179"
+    },
+    {
+      "id": "143",
+      "name": "santosh",
+      "place": "Hyderabad",
+      "phone": "7386339088"
+    }
+  ]
+}
